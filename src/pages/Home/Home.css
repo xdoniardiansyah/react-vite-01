@@ -1,0 +1,16 @@
+.containerHome {
+  background-color: rgb(59, 59, 59);
+  padding: 2rem 3rem;
+  border-radius: 25px;
+}
+
+.buttonLink {
+  background-color: rgb(50, 49, 49);
+  padding: 0.5rem 2rem;
+  border-radius: 10px;
+  color: white;
+}
+
+.buttonLink:hover {
+  color: gray;
+}
